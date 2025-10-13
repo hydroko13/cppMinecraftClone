@@ -33,8 +33,8 @@ ${CMAKE_CURRENT_SOURCE_DIR}/src/blockpos/blockpos.cpp
 
 file(COPY "${CMAKE_CURRENT_SOURCE_DIR}/resources" DESTINATION "${CMAKE_CURRENT_BINARY_DIR}")
 
-add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/glfw-3.4/")
-add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/glm-master/")
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/glfw/")
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/glm/")
 
 
 target_link_libraries(${PROJECT_NAME} glfw)
